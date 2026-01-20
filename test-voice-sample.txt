@@ -1,0 +1,20 @@
+This is a test voice sample for voice cloning.
+
+To use this for testing the voice cloning feature:
+
+1. Copy the text below
+2. Use a text-to-speech service to generate an audio file
+3. Save the audio as an MP3, WAV, or OGG file
+4. Upload the file to the Voice Cloning panel
+
+---
+
+"The quick brown fox jumps over the lazy dog. This is a sample voice recording for testing the voice cloning functionality. With ElevenLabs technology, we can create realistic voice clones that can be used for various applications including education, accessibility, and content creation. The quality of the cloned voice depends on the clarity and length of the original audio sample. For best results, provide a clear audio sample with at least 30 seconds of continuous speech."
+
+---
+
+Recommended specifications for voice samples:
+- Length: 30-60 seconds
+- Format: MP3, WAV, or OGG
+- Quality: Clear, noise-free audio
+- Content: Continuous speech without long pauses

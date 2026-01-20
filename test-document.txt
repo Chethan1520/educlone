@@ -1,0 +1,27 @@
+This is a sample document for testing Text-to-Speech functionality.
+
+This document demonstrates the new capability to upload PDF, Word, and text documents to the EduClone AI Voice Platform.
+
+The system can now process:
+1. Plain text files (.txt)
+2. PDF documents (.pdf)
+3. Microsoft Word documents (.docx)
+
+This enhancement makes the platform much more versatile for users who have content in different formats. Users can now upload their existing documents and convert them to speech without needing to copy and paste text manually.
+
+The document processing service handles:
+- Text extraction from various formats
+- Content cleaning and optimization for speech synthesis
+- File validation and error handling
+- Character limits to ensure reasonable processing times
+
+This is a significant improvement to the user experience!
+
+This is a simple test document for PDF text extraction.
+
+The document contains multiple paragraphs with text that should be extractable by the pdf-parse library.
+
+This is paragraph two.
+This is paragraph three.
+
+End of test document.
